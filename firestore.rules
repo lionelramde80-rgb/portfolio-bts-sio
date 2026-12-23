@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Contenu du portfolio : lecture publique, aucune écriture depuis le site
+    // (le contenu est envoyé avec `npm run seed`, via le SDK Admin).
+    match /content/{doc} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,42 @@
+// Contexte de chaque entreprise (alternance et stages). Aucune information interne.
+export const entreprises = [
+  {
+    id: 'sncf',
+    nom: 'SNCF',
+    type: 'Alternance · depuis 09/2026',
+    poste: 'Alternant administrateur serveur',
+    contexte: 'Groupe public de transport ferroviaire. Rythme : 2 jours en formation, 3 jours en entreprise, sur 24 mois.',
+    activites: ['Masterisation de postes', 'Configuration de switchs et interventions en baie', 'Supervision du parc'],
+    icon: 'train',
+  },
+  {
+    id: 'novo',
+    nom: 'Hôpital NOVO (Pontoise)',
+    type: 'Stage · 04/2025 → 05/2025',
+    poste: 'Technicien d’assistance (titre pro TAI)',
+    contexte: 'Direction des systèmes d’information d’un hôpital multi-sites, où la continuité du service est vitale.',
+    activites: ['Support GLPI', 'Déploiement de postes par SCCM', 'Imprimantes réseau et Active Directory'],
+    mission: 'tai',
+    icon: 'building',
+  },
+  {
+    id: 'cij',
+    nom: 'Centre Info Jeunes Val-d’Oise (Cergy)',
+    type: 'Stage · 12/2024 → 06/2025',
+    poste: 'Technicien d’assistance',
+    contexte: 'Structure d’information jeunesse, au contact direct du public.',
+    activites: ['Accompagnement des usagers', 'Maintenance du parc'],
+    mission: 'stage-cij',
+    icon: 'desktop',
+  },
+  {
+    id: 'snetor',
+    nom: 'Snetor (Courbevoie)',
+    type: 'Stage',
+    poste: 'Stage de découverte',
+    contexte: 'Distributeur international de produits chimiques : première immersion dans une équipe informatique.',
+    activites: ['Brassage de switchs', 'Masterisation'],
+    mission: 'snetor',
+    icon: 'cable',
+  },
+]
