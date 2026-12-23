@@ -9,7 +9,7 @@ export const synthese = {
     "numeroCandidat": "",
     "centre": "Ensitech IT Innovation School, Cergy",
     "option": "SISR",
-    "url": ""
+    "url": "https://portfolio-lionel-ramde.web.app"
   },
   "colonnes": [
     {
